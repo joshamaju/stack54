@@ -46,7 +46,7 @@ The `stack54/locals` subpath exports `getLocals()` for reading the locals object
 
 ## Built in components
 
-Import from `stack54/components` to use `Head`, `Await`, `LiveReload`, or `ClientOnly`. Individual component subpaths are also exported, such as `stack54/components/Head` and `stack54/components/Await`. `Await` is used for deferred content with streaming renders; the other components provide head management, development reload support, and client-only rendering behavior respectively.
+Import components from their subpaths: `stack54/components/Head`, `stack54/components/Await`, `stack54/components/LiveReload`, or `stack54/components/ClientOnly`. `Await` is used for deferred content with streaming renders; the other components provide head management, development reload support, and client-only rendering behavior respectively.
 
 ## Configuration
 
