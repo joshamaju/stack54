@@ -16,7 +16,7 @@ Templates are rendered into HTML on the server. The application decides when and
 
 Write the `<script>` and `<link>` tags that should appear in your HTML. Stack54 processes referenced assets and updates their output paths during the build; it does not invent client behavior, inject an application bundle, or choose a hydration strategy for you.
 
-By default, `svelte.emitCss` is `false`, so component styles are included in the Svelte server render's `head`. If enabled, Vite emits component CSS as separate files. Stack54 does not resolve those files through the manifest and add stylesheet links; the application must link them itself. See the [CSS asset follow-up plan](plans/external-svelte-css-assets.md).
+By default, Svelte component styles are included in the server render's `head`. Set `svelte.emitCss: true` to emit component styles as CSS assets, then set top-level `linkCss: true` to add build-time stylesheet links to rendered views. `linkCss` requires `svelte.emitCss`.
 
 ## Integrations
 
