@@ -43,6 +43,8 @@ export default defineConfig({
 
 `environments` can provide Vite configuration and integrations separately for `client` and `server`. The exact Vite settings available depend on the installed Vite version.
 
+Stack54 retains Vite's default client and SSR export conditions and adds the `svelte` condition to both. Custom `vite.resolve.conditions` and `vite.ssr.resolve.conditions` are preserved.
+
 ## CLI
 
 ```sh
