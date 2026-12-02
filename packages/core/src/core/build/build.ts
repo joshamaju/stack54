@@ -88,15 +88,27 @@ export function* builder({ cwd, env, config, outDir }: Opts) {
       resolved_vite_config = config;
     },
 
-    async writeBundle() {
+    async writeBundle(_options, bundle) {
       if (resolved_vite_config) {
         const { build } = resolved_vite_config;
+        const assets_dir = build.assetsDir.replaceAll("\\", "/");
+        const assets_prefix = assets_dir
+          ? `${assets_dir.replace(/\/+$/, "")}/`
+          : "";
 
-        const dir = path.join(build.outDir, build.assetsDir);
+        const asset_files = Object.values(bundle)
+          .filter(
+            (item): item is vite.Rollup.OutputAsset =>
+              item.type === "asset" &&
+              item.fileName.startsWith(assets_prefix) &&
+              !/\.(?:m?js|cjs)\.map$/.test(item.fileName),
+          )
+          .map((item) => item.fileName);
 
         await copy_server_assets(
-          dir,
-          path.join(outDir, config.build.assetsDir),
+          build.outDir,
+          outDir,
+          asset_files,
         );
       }
     },

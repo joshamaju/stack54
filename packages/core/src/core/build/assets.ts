@@ -1,4 +1,5 @@
 import * as fs from "node:fs/promises";
+import * as path from "node:path";
 
 import { copy } from "../utils/filesystem.js";
 
@@ -10,7 +11,11 @@ function is_missing_file(error: unknown): boolean {
   );
 }
 
-export async function copy_server_assets(sourceDir: string, targetDir: string) {
+export async function copy_server_assets(
+  sourceDir: string,
+  targetDir: string,
+  asset_files?: string[],
+) {
   try {
     await fs.access(sourceDir);
   } catch (error) {
@@ -18,9 +23,28 @@ export async function copy_server_assets(sourceDir: string, targetDir: string) {
     throw error;
   }
 
-  /** Vite emits SSR-referenced files under the server output; move them to the
-   * shared client asset directory after copying so the server tree stays lean.
+  if (!asset_files) {
+    await copy(sourceDir, targetDir);
+    return;
+  }
+
+  /** Copy only Rollup assets to the client output. SSR chunks in this directory
+   * must stay in place because generated server imports resolve relative to it.
    */
-  await copy(sourceDir, targetDir);
-  await fs.rm(sourceDir, { recursive: true });
+  for (const file of asset_files) {
+    const source = path.resolve(sourceDir, file);
+    const target = path.resolve(targetDir, file);
+
+    if (
+      !source.startsWith(`${path.resolve(sourceDir)}${path.sep}`) ||
+      !target.startsWith(`${path.resolve(targetDir)}${path.sep}`)
+    ) {
+      throw new Error(
+        `Cannot copy server asset outside its output directory: ${file}`,
+      );
+    }
+
+    await fs.mkdir(path.dirname(target), { recursive: true });
+    await fs.copyFile(source, target);
+  }
 }
