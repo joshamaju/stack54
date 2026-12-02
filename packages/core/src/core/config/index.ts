@@ -2,7 +2,6 @@ import { existsSync } from "node:fs";
 import * as path from "node:path";
 import { pathToFileURL } from "node:url";
 
-import type { Arrayable } from "@sveltejs/vite-plugin-svelte";
 import { glob } from "glob";
 import type { CompileOptions, PreprocessorGroup } from "svelte/compiler";
 import type { ViteDevServer, UserConfig as ViteUserConfig } from "vite";
@@ -14,6 +13,7 @@ import { all, call, Operation, until, useAbortSignal } from "effection";
 import { use_logger } from "../logger.js";
 
 type Maybe<T> = T | Promise<T>;
+type Arrayable<T> = T | T[];
 
 type Transformer = (code: string, filename: string) => Maybe<void | string>;
 
@@ -71,7 +71,7 @@ export const baseConfigSchema = z.object({
       preprocess: z.custom<Arrayable<PreprocessorGroup>>().optional(),
       compilerOptions: z
         .custom<Omit<CompileOptions, "filename" | "format" | "generate">>()
-        .default({ hydratable: true }),
+        .default({}),
     })
     .default({}),
 });
@@ -103,22 +103,36 @@ export function* resolve(config: ResolvedConfig, cwd: string) {
 
   const signal = yield* useAbortSignal();
 
+  /** Resolve entry patterns together and tie glob work to this operation's
+   * abort signal so cancelled config loads do not leave searches running.
+   */
   const entry =
     typeof file !== "string" && !Array.isArray(file)
       ? Object.fromEntries(
           yield* all(
             Object.entries(file).map(([k, v]) => {
               return call(function* () {
-                return [
-                  k,
-                  (yield* until(glob(v, { cwd, signal })))[0],
-                ] as const;
+                const matches = yield* until(glob(v, { cwd, signal }));
+                if (matches.length === 0) {
+                  throw new Error(
+                    `No entry files matched "${v}" for named entry "${k}"`,
+                  );
+                }
+                /** A named entry represents one Rollup input, so use the first
+                 * match returned for that configured glob.
+                 */
+                return [k, matches[0]] as const;
               });
             }),
           ),
         )
       : yield* (function* () {
           const files = yield* until(glob(file, { cwd, signal }));
+          if (files.length === 0) {
+            throw new Error(
+              `No entry files matched configured pattern${Array.isArray(file) && file.length > 1 ? "s" : ""}: ${Array.isArray(file) ? file.join(", ") : file}`,
+            );
+          }
           return Array.isArray(file) ? files : files[0];
         })();
 
@@ -134,12 +148,16 @@ export class Config {
   *load(command: Command): Operation<ResolvedConfig> {
     const file = this.file;
 
+    /** Config may be exported as a value or a command-aware factory. */
     let config: UserConfig | ((command: Command) => UserConfig) = {};
 
     const logger = yield* use_logger();
 
     if (existsSync(file)) {
       const url = pathToFileURL(file);
+      /** The timestamp bypasses the ESM module cache so dev restarts pick up
+       * edits to the configuration module.
+       */
       const module = yield* until(import(`${url.href}?ts=${Date.now()}`));
       config = module.default;
     } else {

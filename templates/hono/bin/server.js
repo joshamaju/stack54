@@ -4,11 +4,11 @@ import { Hono } from "hono";
 import { serve } from "@hono/node-server";
 import { serveStatic } from "@hono/node-server/serve-static";
 
-import router from "../dist/server/index.js";
+import router from "../dist/server/entry.js";
 
 const app = new Hono();
 
-app.use("/assets/*", serveStatic({ root: "./dist" }));
+app.use("/client/*", serveStatic({ root: "./dist" }));
 app.use("*", serveStatic({ root: "./static" }));
 
 app.route("/", router);

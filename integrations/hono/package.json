@@ -1,6 +1,6 @@
 {
   "name": "@stack54/hono",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "",
   "type": "module",
   "homepage": "https://github.com/joshamaju/stack54/blob/main/integrations/hono/README.md",
@@ -37,7 +37,7 @@
     "@types/set-cookie-parser": "^2.4.7",
     "hono": "^4.6.10",
     "typescript": "^5.3.3",
-    "vite": "^7.0.0"
+    "vite": "^8.0.9"
   },
   "peerDependencies": {
     "hono": "^4.10.3"
