@@ -1,5 +1,6 @@
 import { svelte, vitePreprocess } from "@sveltejs/vite-plugin-svelte";
 import * as vite from "vite";
+import type { Operation } from "effection";
 
 import { ResolvedConfig } from "../config/index.js";
 import { Command } from "../types.js";
@@ -7,6 +8,7 @@ import { integrations_container_plugin } from "../vite-plugins/integrations/inde
 import { array } from "./index.js";
 
 type CreateViteOptions = {
+  cwd: string;
   mode: string;
   command?: Command;
   logger?: vite.Logger;
@@ -26,10 +28,10 @@ export function get_svelte_config(config: ResolvedConfig) {
   return { ...svelte_config, preprocess: preprocessors };
 }
 
-export function make_vite_config(
+export function* make_vite_config(
   config: ResolvedConfig,
-  { mode, command, logger }: CreateViteOptions,
-) {
+  { cwd, mode, command, logger }: CreateViteOptions,
+): Operation<vite.InlineConfig> {
   const { plugins, ...vite_config } = config.vite;
   const entries =
     typeof config.entry === "string"
@@ -54,7 +56,7 @@ export function make_vite_config(
     resolve: { conditions: ["browser", "default"] },
     plugins: [
       svelte(config.svelte) as vite.PluginOption,
-      integrations_container_plugin(config),
+      yield* integrations_container_plugin(config, cwd),
       ...(plugins ?? []),
     ],
     optimizeDeps:
