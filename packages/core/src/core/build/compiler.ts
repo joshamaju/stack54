@@ -101,6 +101,68 @@ function parseHTML(html: string) {
   return cheerio.load(html, undefined, false);
 }
 
+/**
+ * Add build-resolved component CSS URLs to the view's Svelte head. Skip links
+ * already authored in the view so generated and user-provided URLs do not
+ * duplicate one another. A head block is created when the view has none.
+ */
+function inject_component_stylesheets(
+  code: string,
+  filename: string,
+  stylesheet_urls: string[],
+): string {
+  if (stylesheet_urls.length === 0) return code;
+
+  const ast = compiler.parse(code, { filename, modern: true });
+
+  const heads = (ast.fragment.nodes as any[]).filter(
+    (node) => node.type === "SvelteHead",
+  );
+
+  const authored_urls = new Set<string>();
+
+  walk(ast.fragment as any, {
+    enter(node) {
+      const element = node as Element;
+      if (element.type === "RegularElement" && element.name === "link") {
+        const href = get_static_attribute(element, "href");
+        if (href) authored_urls.add(href);
+      }
+    },
+  });
+
+  const links = [...new Set(stylesheet_urls)]
+    .filter((url) => !authored_urls.has(url))
+    .map(
+      (url) =>
+        `<link rel="stylesheet" href="${url.replaceAll("&", "&amp;").replaceAll('"', "&quot;")}">`,
+    );
+
+  if (links.length === 0) return code;
+
+  const injected = `\n${links.join("\n")}\n`;
+  const s = new MagicString(code);
+
+  if (heads.length > 0) {
+    // Put generated links inside the existing head, alongside authored head
+    // content, rather than creating a second head block.
+    const head = heads[0] as { start: number; end: number };
+    const closing_tag = code.lastIndexOf("</svelte:head>", head.end);
+
+    if (closing_tag < head.start) {
+      throw new Error(`Could not find closing <svelte:head> in ${filename}`);
+    }
+
+    s.appendLeft(closing_tag, injected);
+  } else {
+    // Svelte views need not declare <svelte:head>; append one for the generated
+    // stylesheet links when there is no existing block.
+    s.append(`\n<svelte:head>${injected}</svelte:head>\n`);
+  }
+
+  return s.toString();
+}
+
 const ID_ATTR = "data-stack54";
 
 /**
@@ -165,12 +227,14 @@ export function* compile({
   outDir,
   config,
   filename,
+  stylesheet_urls = [],
 }: {
   dir: string;
   code: string;
   outDir: string;
   filename: string;
   config: ResolvedConfig;
+  stylesheet_urls?: string[];
 }): Operation<{ code: string; manifest: ManifestEntry[] } | null> {
   const p = path.parse(filename);
 
@@ -189,20 +253,27 @@ export function* compile({
     compiler.preprocess(code, preprocessors, { filename }),
   );
 
-  code =
-    !has_html_integrations(config)
-      ? processed.code
-      : yield* run_html_pre_transform(config, {
-          code: processed.code,
-          filename,
-        });
+  code = !has_html_integrations(config)
+    ? processed.code
+    : yield* run_html_pre_transform(config, {
+        code: processed.code,
+        filename,
+      });
 
   const assets = collect_assets(code, filename);
 
   // skip views with no client assets to process
   if (assets.length <= 0) {
     logger.debug("Skipping view. No asset");
-    return null;
+    if (stylesheet_urls.length === 0) return null;
+
+    code = inject_component_stylesheets(code, filename, stylesheet_urls);
+
+    code = !has_html_integrations(config)
+      ? code
+      : yield* run_html_post_transform(config, { code, filename });
+
+    return { code, manifest: [] };
   }
 
   yield* call(() => fs.mkdir(root, { recursive: true }));
@@ -214,7 +285,7 @@ export function* compile({
       return call(function* () {
         const id = crypto.randomUUID();
         const code = s.slice(node.start, node.end);
-        const filename = path.join(root, `${i}.html`);
+        const filename = path.join(root, i + ".html");
         yield* call(() => fs.writeFile(filename, code));
         return [filename, { id, code, node }] as const;
       });
@@ -398,12 +469,11 @@ export function* compile({
     }
   }
 
-  code = s.toString();
+  code = inject_component_stylesheets(s.toString(), filename, stylesheet_urls);
 
-  code =
-    !has_html_integrations(config)
-      ? code
-      : yield* run_html_post_transform(config, { code, filename });
+  code = !has_html_integrations(config)
+    ? code
+    : yield* run_html_post_transform(config, { code, filename });
 
   return { code, manifest };
 }
