@@ -33,9 +33,10 @@ export default defineConfig({
 | `build.assetPrefix` | `"/"` | URL prefix used for built assets. |
 | `build.minify` | `true` | Whether build output is minified. |
 | `build.copyStaticDir` | `false` | Whether to copy the static directory during build. |
+| `linkCss` | `false` | Link each rendered view's emitted component CSS at build time. Requires `svelte.emitCss: true`. |
 | `env.dir` | unset | Optional environment file directory. |
 | `env.publicPrefix` | `"PUBLIC_"` | Prefix for values exposed as public environment values. |
-| `svelte.emitCss` | `false` | Whether to emit component CSS as separate assets. |
+| `svelte.emitCss` | `false` | Pass the CSS emission option to `vite-plugin-svelte`. Required alongside top-level `linkCss`; alone, it does not enable Stack54's view-to-CSS linking. |
 | `svelte.extensions` | `[".svelte"]` | Svelte file extensions. |
 | `svelte.preprocess` | unset | Svelte preprocessors. |
 | `svelte.compilerOptions` | `{}` | Svelte compiler options (excluding filename, format, and generate). |

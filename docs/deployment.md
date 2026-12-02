@@ -76,7 +76,8 @@ The examples use the starter defaults. Review these settings before deployment:
 - `build.assetsDir` controls the asset subdirectory (default `client`; Vite output and integration behavior determine the final layout).
 - `build.assetPrefix` controls the URL prefix (default `/`).
 - `staticDir` selects the public file directory (default `static`).
-- `svelte.emitCss` defaults to `false`. If enabled, link emitted component CSS in the rendered document yourself; Stack54 does not insert those links automatically.
+- `svelte.emitCss` defaults to `false` and controls whether Svelte component CSS is emitted as assets.
+- `linkCss` defaults to `false`. Set it to `true` alongside `svelte.emitCss: true` to link emitted stylesheets to rendered views during the build.
 
 Ensure that the URLs written into rendered HTML resolve to the paths your server or CDN serves. Use long lived immutable caching only for fingerprinted build assets. Choose a shorter or revalidation policy for public files whose names can remain constant as their contents change.
 
