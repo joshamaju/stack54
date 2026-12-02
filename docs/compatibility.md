@@ -11,7 +11,7 @@ The current 1.x line requires:
 
 Existing Svelte 4 component syntax can remain in use with Svelte 5; converting components to runes is not required. Code that passes components directly to Stack54 must use Svelte 5 `Component` values. Stack54 renders them through `svelte/server`; Svelte 4 constructors, instance `.render()` calls, and `css.code` output are unsupported. Client entry points that instantiate components must use `mount`, `hydrate`, and `unmount` rather than constructors and `$destroy`.
 
-Svelte 5 island components do not support slotted children. Component CSS is included in the server render head by default (`svelte.emitCss: false`). If `emitCss` is enabled, link emitted CSS assets in the document yourself; Stack54 does not add those links automatically.
+Svelte 5 island components do not support slotted children. Component CSS is included in the server render head by default. Set `svelte.emitCss: true` to emit component CSS assets, then set top-level `linkCss: true` to link those assets at build time. `linkCss` requires `svelte.emitCss`; setting `svelte.emitCss` alone does not enable Stack54's stylesheet linking.
 
 ## Svelte 4 projects
 

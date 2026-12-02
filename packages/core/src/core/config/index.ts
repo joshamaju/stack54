@@ -58,6 +58,8 @@ export const baseConfigSchema = z.object({
       copyStaticDir: z.boolean().default(false),
     })
     .default({}),
+  /** Link externally emitted Svelte component styles from rendered views. */
+  linkCss: z.boolean().default(false),
   env: z
     .object({
       dir: z.string().optional(),
@@ -83,6 +85,14 @@ const userConfigSchema = baseConfigSchema.extend({
       baseConfigSchema.pick({ vite: true, integrations: true }),
     )
     .default({}),
+}).superRefine((config, context) => {
+  if (config.linkCss && !config.svelte.emitCss) {
+    context.addIssue({
+      code: "custom",
+      path: ["svelte", "emitCss"],
+      message: "linkCss requires svelte.emitCss to be true",
+    });
+  }
 });
 
 export type UserConfig = z.input<typeof userConfigSchema>;
