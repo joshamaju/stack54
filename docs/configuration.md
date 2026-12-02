@@ -41,6 +41,8 @@ export default defineConfig({
 | `svelte.preprocess` | unset | Svelte preprocessors. |
 | `svelte.compilerOptions` | `{}` | Svelte compiler options (excluding filename, format, and generate). |
 
+Other `svelte` options are passed through to `@sveltejs/vite-plugin-svelte`. This includes plugin options such as `include`, `onwarn`, and `prebundleSvelteLibraries`. Stack54 prepends `vitePreprocess()` to any configured preprocessors.
+
 `environments` can provide Vite configuration and integrations separately for `client` and `server`. The exact Vite settings available depend on the installed Vite version.
 
 ## CLI

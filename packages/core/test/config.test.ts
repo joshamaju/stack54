@@ -21,6 +21,25 @@ it("should load config", async () => {
   expect(config).toMatchObject({ entry: "./stub-entry.js" });
 });
 
+it("should preserve Svelte plugin options outside Stack54's schema", async () => {
+  const cwd = join(process.cwd(), "test/fixtures");
+  const loader = new Config(cwd, join(cwd, "svelte-options-config.js"));
+
+  const config = await run(function* () {
+    yield* Logger.set(logger);
+    return yield* loader.resolve(yield* loader.load("build"));
+  });
+
+  expect(config.svelte).toMatchObject({
+    include: ["src/components/**"],
+    prebundleSvelteLibraries: true,
+  });
+  expect(config.svelte.onwarn).toEqual(expect.any(Function));
+  expect(config.svelte.preprocess).toEqual(
+    expect.arrayContaining([expect.any(Object)]),
+  );
+});
+
 it("should resolve config with glob entry", async () => {
   const cwd = join(process.cwd(), "test/fixtures");
   const loader = new Config(cwd, join(cwd, "./glob-config.js"));
