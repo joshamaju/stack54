@@ -75,6 +75,9 @@ export const baseConfigSchema = z.object({
         .custom<Omit<CompileOptions, "filename" | "format" | "generate">>()
         .default({}),
     })
+    // Preserve Svelte plugin options Stack54 does not need to inspect, such as
+    // `include`, `onwarn`, and `prebundleSvelteLibraries`.
+    .passthrough()
     .default({}),
 });
 
