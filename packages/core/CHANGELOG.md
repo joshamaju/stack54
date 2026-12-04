@@ -1,5 +1,16 @@
 # mpa
 
+## 1.0.1
+
+### Patch Changes
+
+- 95489ea: Include Svelte and Node conditions when resolving client and SSR exports.
+- 64c88a6: Link Svelte component CSS emitted by `svelte.emitCss` in rendered views.
+- c5fa152: Preserve additional Svelte Vite plugin options in Stack54 configuration.
+- b36d434: Keep SSR JavaScript chunks in the server output while copying emitted assets to the client output.
+- 2f0cb78: Remove components barrel export to avoid breaking import conditions resolution
+- e3f9e24: Run integration transform hooks for configured views in dev mode.
+
 ## 1.0.0
 
 ### Major Changes
