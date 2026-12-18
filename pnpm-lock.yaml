@@ -598,7 +598,7 @@ importers:
         version: 7.0.8
       giget:
         specifier: ^3.0.0
-        version: 3.3.1
+        version: 3.3.2
       kleur:
         specifier: ^4.1.5
         version: 4.1.5
@@ -2271,8 +2271,8 @@ packages:
     resolution: {integrity: sha512-sTSfBjoXBp89JvIKIefqw7U2CCebsc74kiY6awiGogKtoSGbgjYE/G/+l9sF3MWFPNc9IcoOC4ODfKHfxFmp0g==}
     engines: {node: '>= 0.4'}
 
-  giget@3.3.1:
-    resolution: {integrity: sha512-r+mvuDjrjMpsdw46Kmeydb8bdHm7wOKw8wNBtTndkjbPjgAp5oUJUxRE76wZFknxIPokfWvep2qSXK37aXE6zg==}
+  giget@3.3.2:
+    resolution: {integrity: sha512-QvDrtEcSjwEUx0vzeY8TINwz3PVwAKs0xHYtHGSZfQ3V3ZMtUFFzW+ecUB4zB6a2ffHbXclNDafr/p/Z/kMUag==}
     hasBin: true
 
   glob-parent@5.1.2:
@@ -4901,7 +4901,7 @@ snapshots:
       dunder-proto: 1.0.1
       es-object-atoms: 1.1.1
 
-  giget@3.3.1: {}
+  giget@3.3.2: {}
 
   glob-parent@5.1.2:
     dependencies:
