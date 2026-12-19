@@ -10,7 +10,7 @@ importers:
     devDependencies:
       '@changesets/cli':
         specifier: ^2.27.1
-        version: 2.31.1(@types/node@24.13.3)
+        version: 2.31.1(@types/node@24.19.5)
       playwright:
         specifier: ^1.41.1
         version: 1.62.1
@@ -32,7 +32,7 @@ importers:
         version: 5.0.6
       '@types/node':
         specifier: ^24.0.0
-        version: 24.13.3
+        version: 24.19.5
       express:
         specifier: ^5.0.0
         version: 5.2.1
@@ -41,7 +41,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^8.0.9
-        version: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+        version: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
 
   integrations/express/test/custom-entry:
     dependencies:
@@ -66,7 +66,7 @@ importers:
         version: 1.58.2
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.1
-        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))
       '@tsconfig/svelte':
         specifier: ^5.0.2
         version: 5.0.9
@@ -75,7 +75,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^8.0.9
-        version: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+        version: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
 
   integrations/express/test/default:
     dependencies:
@@ -100,7 +100,7 @@ importers:
         version: 1.58.2
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.1
-        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))
       '@tsconfig/svelte':
         specifier: ^5.0.2
         version: 5.0.9
@@ -109,7 +109,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^8.0.9
-        version: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+        version: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
 
   integrations/express/test/invalid-entry:
     dependencies:
@@ -134,7 +134,7 @@ importers:
         version: 1.58.2
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.1
-        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))
       '@tsconfig/svelte':
         specifier: ^5.0.2
         version: 5.0.9
@@ -143,10 +143,10 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^8.0.9
-        version: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+        version: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
       vitest:
         specifier: ^4.0.16
-        version: 4.1.12(@types/node@24.13.3)(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 4.1.12(@types/node@24.19.5)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))
 
   integrations/hono:
     dependencies:
@@ -165,7 +165,7 @@ importers:
     devDependencies:
       '@types/node':
         specifier: ^24.0.0
-        version: 24.13.3
+        version: 24.19.5
       '@types/set-cookie-parser':
         specifier: ^2.4.7
         version: 2.4.10
@@ -177,7 +177,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^8.0.9
-        version: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+        version: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
 
   integrations/hono/test/custom-entry:
     dependencies:
@@ -205,7 +205,7 @@ importers:
         version: 1.58.2
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.1
-        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))
       '@tsconfig/svelte':
         specifier: ^5.0.2
         version: 5.0.9
@@ -214,7 +214,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^8.0.9
-        version: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+        version: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
 
   integrations/hono/test/default:
     dependencies:
@@ -242,7 +242,7 @@ importers:
         version: 1.58.2
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.1
-        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))
       '@tsconfig/svelte':
         specifier: ^5.0.2
         version: 5.0.9
@@ -251,7 +251,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^8.0.9
-        version: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+        version: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
 
   integrations/hono/test/invalid-entry:
     dependencies:
@@ -279,7 +279,7 @@ importers:
         version: 1.58.2
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.1
-        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))
       '@tsconfig/svelte':
         specifier: ^5.0.2
         version: 5.0.9
@@ -288,10 +288,10 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^8.0.9
-        version: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+        version: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
       vitest:
         specifier: ^4.0.16
-        version: 4.1.12(@types/node@24.13.3)(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 4.1.12(@types/node@24.19.5)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))
 
   integrations/island:
     dependencies:
@@ -312,11 +312,11 @@ importers:
         version: 2.3.0
       vite:
         specifier: ^8.0.9
-        version: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+        version: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
     devDependencies:
       '@types/node':
         specifier: ^24.0.0
-        version: 24.13.3
+        version: 24.19.5
       svelte:
         specifier: ^5.57.2
         version: 5.57.3
@@ -340,14 +340,14 @@ importers:
         version: 2.3.0
       vite:
         specifier: ^8.0.9
-        version: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+        version: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
       zod:
         specifier: ^3.23.8
         version: 3.25.76
     devDependencies:
       '@types/node':
         specifier: ^24.0.0
-        version: 24.13.3
+        version: 24.19.5
       typescript:
         specifier: ^5.3.3
         version: 5.9.3
@@ -365,11 +365,11 @@ importers:
         version: 2.3.0
       vite:
         specifier: ^7.0.0
-        version: 7.3.7(@types/node@24.13.3)(lightningcss@1.33.0)(yaml@2.9.1)
+        version: 7.3.7(@types/node@24.19.5)(lightningcss@1.33.0)(yaml@2.9.1)
     devDependencies:
       '@types/node':
         specifier: ^24.0.0
-        version: 24.13.3
+        version: 24.19.5
       svelte:
         specifier: 4.2.20
         version: 4.2.20
@@ -378,7 +378,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.0.17
-        version: 4.1.12(@types/node@24.13.3)(vite@7.3.7(@types/node@24.13.3)(lightningcss@1.33.0)(yaml@2.9.1))
+        version: 4.1.12(@types/node@24.19.5)(vite@7.3.7(@types/node@24.19.5)(lightningcss@1.33.0)(yaml@2.9.1))
 
   integrations/streaming/test/app:
     dependencies:
@@ -409,7 +409,7 @@ importers:
         version: 1.58.2
       '@sveltejs/vite-plugin-svelte':
         specifier: ^3.0.1
-        version: 3.1.2(svelte@4.2.20)(vite@5.4.21(@types/node@24.13.3)(lightningcss@1.33.0))
+        version: 3.1.2(svelte@4.2.20)(vite@5.4.21(@types/node@24.19.5)(lightningcss@1.33.0))
       '@tsconfig/svelte':
         specifier: ^5.0.2
         version: 5.0.9
@@ -418,7 +418,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^5.0.10
-        version: 5.4.21(@types/node@24.13.3)(lightningcss@1.33.0)
+        version: 5.4.21(@types/node@24.19.5)(lightningcss@1.33.0)
 
   integrations/test-utils:
     dependencies:
@@ -485,10 +485,10 @@ importers:
     devDependencies:
       '@changesets/cli':
         specifier: ^2.27.1
-        version: 2.31.1(@types/node@24.13.3)
+        version: 2.31.1(@types/node@24.19.5)
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.1
-        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))
       '@types/cookie':
         specifier: ^0.6.0
         version: 0.6.0
@@ -497,7 +497,7 @@ importers:
         version: 11.0.4
       '@types/node':
         specifier: ^24.0.0
-        version: 24.13.3
+        version: 24.19.5
       '@types/picomatch':
         specifier: ^4.0.0
         version: 4.0.2
@@ -509,10 +509,10 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^8.0.9
-        version: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+        version: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
       vitest:
         specifier: ^4.0.16
-        version: 4.1.12(@types/node@24.13.3)(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 4.1.12(@types/node@24.19.5)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))
 
   packages/core/test/apps/basic:
     dependencies:
@@ -537,7 +537,7 @@ importers:
         version: 1.58.2
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.1
-        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))
       '@tsconfig/svelte':
         specifier: ^5.0.2
         version: 5.0.9
@@ -549,7 +549,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^8.0.9
-        version: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+        version: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
 
   packages/core/test/apps/error:
     dependencies:
@@ -574,7 +574,7 @@ importers:
         version: 1.58.2
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.1
-        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))
       '@tsconfig/svelte':
         specifier: ^5.0.2
         version: 5.0.9
@@ -586,13 +586,13 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^8.0.9
-        version: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+        version: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
 
   packages/create:
     dependencies:
       '@inquirer/prompts':
         specifier: ^8.0.0
-        version: 8.8.2(@types/node@24.13.3)
+        version: 8.8.2(@types/node@24.19.5)
       '@octokit/core':
         specifier: ^7.0.0
         version: 7.0.8
@@ -614,10 +614,10 @@ importers:
     devDependencies:
       '@changesets/cli':
         specifier: ^2.27.1
-        version: 2.31.1(@types/node@24.13.3)
+        version: 2.31.1(@types/node@24.19.5)
       '@types/node':
         specifier: ^24.0.0
-        version: 24.13.3
+        version: 24.19.5
       '@types/yargs':
         specifier: ^17.0.33
         version: 17.0.35
@@ -1707,11 +1707,8 @@ packages:
   '@types/node@12.20.55':
     resolution: {integrity: sha512-J8xLz7q2OFulZ2cyGTLE1TbbZcjpno7FaN6zdJNrgAdrJ+DZzh/uFR6YrTb4C+nXakvud8Q4+rbhoIWlYQbUFQ==}
 
-  '@types/node@24.12.2':
-    resolution: {integrity: sha512-A1sre26ke7HDIuY/M23nd9gfB+nrmhtYyMINbjI1zHJxYteKR6qSMX56FsmjMcDb3SMcjJg5BiRRgOCC/yBD0g==}
-
-  '@types/node@24.13.3':
-    resolution: {integrity: sha512-Dh8vAsV36ig5wa9OX4pXvMc9D3Veibfw2wix0CUwYODLD8nkj9UsLjASr49nPg+2eKzxhBV+v7L8pXvT4e639Q==}
+  '@types/node@24.19.5':
+    resolution: {integrity: sha512-ec/rFZqAUZi/EC7ULlCz+5PA1LhVyJRuKosNWxIwxqmTBl2s3HrNfHePxJboPKzzjPl4POoSp1b0bSyrjz2sRQ==}
 
   '@types/picomatch@4.0.2':
     resolution: {integrity: sha512-qHHxQ+P9PysNEGbALT8f8YOSHW0KJu6l2xU8DYY0fu/EmGxXdVnuTLvFUvBgPJMSqXq29SYHveejeAha+4AYgA==}
@@ -3077,11 +3074,8 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
-  undici-types@7.16.0:
-    resolution: {integrity: sha512-Zz+aZWSj8LE6zoxD+xrjh4VfkIG8Ya6LvYkZqtUQGJPZjYl53ypCaUwWqo7eI0x66KBGeRo+mlBEkMSeSZ38Nw==}
-
-  undici-types@7.18.2:
-    resolution: {integrity: sha512-AsuCzffGHJybSaRrmr5eHr81mwJU3kjw6M+uprWvCXiNeN9SOGwQ3Jn8jb8m3Z6izVgknn1R0FTCEAP2QrLY/w==}
+  undici-types@7.24.6:
+    resolution: {integrity: sha512-WRNW+sJgj5OBN4/0JpHFqtqzhpbnV0GuB+OozA9gCL7a993SmU+1JBZCzLNxYsbMfIeDL+lTsphD5jN5N+n0zg==}
 
   undici@6.27.0:
     resolution: {integrity: sha512-YmfV3YnEDzXRC5lZ2jWtWWHKGUm1zIt8AhesR1tens+HTNv+YZlN/dp6G727LOvMJ8xjP9Be7Y2Sdr96LDm+pg==}
@@ -3389,7 +3383,7 @@ snapshots:
     dependencies:
       '@changesets/types': 6.1.0
 
-  '@changesets/cli@2.31.1(@types/node@24.13.3)':
+  '@changesets/cli@2.31.1(@types/node@24.19.5)':
     dependencies:
       '@changesets/apply-release-plan': 7.1.1
       '@changesets/assemble-release-plan': 6.0.10
@@ -3405,7 +3399,7 @@ snapshots:
       '@changesets/should-skip-package': 0.1.2
       '@changesets/types': 6.1.0
       '@changesets/write': 0.4.0
-      '@inquirer/external-editor': 1.0.3(@types/node@24.13.3)
+      '@inquirer/external-editor': 1.0.3(@types/node@24.19.5)
       '@manypkg/get-packages': 1.1.3
       ansi-colors: 4.1.3
       enquirer: 2.4.1
@@ -3652,130 +3646,130 @@ snapshots:
 
   '@inquirer/ansi@2.1.2': {}
 
-  '@inquirer/checkbox@5.3.2(@types/node@24.13.3)':
+  '@inquirer/checkbox@5.3.2(@types/node@24.19.5)':
     dependencies:
       '@inquirer/ansi': 2.1.2
-      '@inquirer/core': 12.1.2(@types/node@24.13.3)
+      '@inquirer/core': 12.1.2(@types/node@24.19.5)
       '@inquirer/figures': 2.1.1
-      '@inquirer/type': 4.3.2(@types/node@24.13.3)
+      '@inquirer/type': 4.3.2(@types/node@24.19.5)
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
-  '@inquirer/confirm@6.4.2(@types/node@24.13.3)':
+  '@inquirer/confirm@6.4.2(@types/node@24.19.5)':
     dependencies:
-      '@inquirer/core': 12.1.2(@types/node@24.13.3)
-      '@inquirer/type': 4.3.2(@types/node@24.13.3)
+      '@inquirer/core': 12.1.2(@types/node@24.19.5)
+      '@inquirer/type': 4.3.2(@types/node@24.19.5)
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
-  '@inquirer/core@12.1.2(@types/node@24.13.3)':
+  '@inquirer/core@12.1.2(@types/node@24.19.5)':
     dependencies:
       '@inquirer/ansi': 2.1.2
       '@inquirer/figures': 2.1.1
-      '@inquirer/type': 4.3.2(@types/node@24.13.3)
+      '@inquirer/type': 4.3.2(@types/node@24.19.5)
       cli-width: 4.1.0
       fast-string-width: 3.0.2
       fast-wrap-ansi: 0.2.2
       mute-stream: 3.0.0
       signal-exit: 4.1.0
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
-  '@inquirer/editor@5.5.1(@types/node@24.13.3)':
+  '@inquirer/editor@5.5.1(@types/node@24.19.5)':
     dependencies:
-      '@inquirer/core': 12.1.2(@types/node@24.13.3)
-      '@inquirer/external-editor': 3.1.2(@types/node@24.13.3)
-      '@inquirer/type': 4.3.2(@types/node@24.13.3)
+      '@inquirer/core': 12.1.2(@types/node@24.19.5)
+      '@inquirer/external-editor': 3.1.2(@types/node@24.19.5)
+      '@inquirer/type': 4.3.2(@types/node@24.19.5)
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
-  '@inquirer/expand@5.2.2(@types/node@24.13.3)':
+  '@inquirer/expand@5.2.2(@types/node@24.19.5)':
     dependencies:
-      '@inquirer/core': 12.1.2(@types/node@24.13.3)
-      '@inquirer/type': 4.3.2(@types/node@24.13.3)
+      '@inquirer/core': 12.1.2(@types/node@24.19.5)
+      '@inquirer/type': 4.3.2(@types/node@24.19.5)
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
-  '@inquirer/external-editor@1.0.3(@types/node@24.13.3)':
-    dependencies:
-      chardet: 2.2.0
-      iconv-lite: 0.7.3
-    optionalDependencies:
-      '@types/node': 24.13.3
-
-  '@inquirer/external-editor@3.1.2(@types/node@24.13.3)':
+  '@inquirer/external-editor@1.0.3(@types/node@24.19.5)':
     dependencies:
       chardet: 2.2.0
       iconv-lite: 0.7.3
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
+
+  '@inquirer/external-editor@3.1.2(@types/node@24.19.5)':
+    dependencies:
+      chardet: 2.2.0
+      iconv-lite: 0.7.3
+    optionalDependencies:
+      '@types/node': 24.19.5
 
   '@inquirer/figures@2.1.1': {}
 
-  '@inquirer/input@5.2.2(@types/node@24.13.3)':
+  '@inquirer/input@5.2.2(@types/node@24.19.5)':
     dependencies:
-      '@inquirer/core': 12.1.2(@types/node@24.13.3)
-      '@inquirer/type': 4.3.2(@types/node@24.13.3)
+      '@inquirer/core': 12.1.2(@types/node@24.19.5)
+      '@inquirer/type': 4.3.2(@types/node@24.19.5)
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
-  '@inquirer/number@4.3.2(@types/node@24.13.3)':
+  '@inquirer/number@4.3.2(@types/node@24.19.5)':
     dependencies:
-      '@inquirer/core': 12.1.2(@types/node@24.13.3)
-      '@inquirer/type': 4.3.2(@types/node@24.13.3)
+      '@inquirer/core': 12.1.2(@types/node@24.19.5)
+      '@inquirer/type': 4.3.2(@types/node@24.19.5)
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
-  '@inquirer/password@5.3.2(@types/node@24.13.3)':
-    dependencies:
-      '@inquirer/ansi': 2.1.2
-      '@inquirer/core': 12.1.2(@types/node@24.13.3)
-      '@inquirer/type': 4.3.2(@types/node@24.13.3)
-    optionalDependencies:
-      '@types/node': 24.13.3
-
-  '@inquirer/prompts@8.8.2(@types/node@24.13.3)':
-    dependencies:
-      '@inquirer/checkbox': 5.3.2(@types/node@24.13.3)
-      '@inquirer/confirm': 6.4.2(@types/node@24.13.3)
-      '@inquirer/editor': 5.5.1(@types/node@24.13.3)
-      '@inquirer/expand': 5.2.2(@types/node@24.13.3)
-      '@inquirer/input': 5.2.2(@types/node@24.13.3)
-      '@inquirer/number': 4.3.2(@types/node@24.13.3)
-      '@inquirer/password': 5.3.2(@types/node@24.13.3)
-      '@inquirer/rawlist': 5.4.2(@types/node@24.13.3)
-      '@inquirer/search': 4.4.2(@types/node@24.13.3)
-      '@inquirer/select': 5.3.2(@types/node@24.13.3)
-    optionalDependencies:
-      '@types/node': 24.13.3
-
-  '@inquirer/rawlist@5.4.2(@types/node@24.13.3)':
-    dependencies:
-      '@inquirer/core': 12.1.2(@types/node@24.13.3)
-      '@inquirer/type': 4.3.2(@types/node@24.13.3)
-    optionalDependencies:
-      '@types/node': 24.13.3
-
-  '@inquirer/search@4.4.2(@types/node@24.13.3)':
-    dependencies:
-      '@inquirer/core': 12.1.2(@types/node@24.13.3)
-      '@inquirer/figures': 2.1.1
-      '@inquirer/type': 4.3.2(@types/node@24.13.3)
-    optionalDependencies:
-      '@types/node': 24.13.3
-
-  '@inquirer/select@5.3.2(@types/node@24.13.3)':
+  '@inquirer/password@5.3.2(@types/node@24.19.5)':
     dependencies:
       '@inquirer/ansi': 2.1.2
-      '@inquirer/core': 12.1.2(@types/node@24.13.3)
-      '@inquirer/figures': 2.1.1
-      '@inquirer/type': 4.3.2(@types/node@24.13.3)
+      '@inquirer/core': 12.1.2(@types/node@24.19.5)
+      '@inquirer/type': 4.3.2(@types/node@24.19.5)
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
-  '@inquirer/type@4.3.2(@types/node@24.13.3)':
+  '@inquirer/prompts@8.8.2(@types/node@24.19.5)':
+    dependencies:
+      '@inquirer/checkbox': 5.3.2(@types/node@24.19.5)
+      '@inquirer/confirm': 6.4.2(@types/node@24.19.5)
+      '@inquirer/editor': 5.5.1(@types/node@24.19.5)
+      '@inquirer/expand': 5.2.2(@types/node@24.19.5)
+      '@inquirer/input': 5.2.2(@types/node@24.19.5)
+      '@inquirer/number': 4.3.2(@types/node@24.19.5)
+      '@inquirer/password': 5.3.2(@types/node@24.19.5)
+      '@inquirer/rawlist': 5.4.2(@types/node@24.19.5)
+      '@inquirer/search': 4.4.2(@types/node@24.19.5)
+      '@inquirer/select': 5.3.2(@types/node@24.19.5)
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
+
+  '@inquirer/rawlist@5.4.2(@types/node@24.19.5)':
+    dependencies:
+      '@inquirer/core': 12.1.2(@types/node@24.19.5)
+      '@inquirer/type': 4.3.2(@types/node@24.19.5)
+    optionalDependencies:
+      '@types/node': 24.19.5
+
+  '@inquirer/search@4.4.2(@types/node@24.19.5)':
+    dependencies:
+      '@inquirer/core': 12.1.2(@types/node@24.19.5)
+      '@inquirer/figures': 2.1.1
+      '@inquirer/type': 4.3.2(@types/node@24.19.5)
+    optionalDependencies:
+      '@types/node': 24.19.5
+
+  '@inquirer/select@5.3.2(@types/node@24.19.5)':
+    dependencies:
+      '@inquirer/ansi': 2.1.2
+      '@inquirer/core': 12.1.2(@types/node@24.19.5)
+      '@inquirer/figures': 2.1.1
+      '@inquirer/type': 4.3.2(@types/node@24.19.5)
+    optionalDependencies:
+      '@types/node': 24.19.5
+
+  '@inquirer/type@4.3.2(@types/node@24.19.5)':
+    optionalDependencies:
+      '@types/node': 24.19.5
 
   '@jamx/logger@0.1.0': {}
 
@@ -4136,42 +4130,42 @@ snapshots:
     dependencies:
       acorn: 8.19.0
 
-  '@sveltejs/vite-plugin-svelte-inspector@2.1.0(@sveltejs/vite-plugin-svelte@3.1.2(svelte@4.2.20)(vite@5.4.21(@types/node@24.13.3)(lightningcss@1.33.0)))(svelte@4.2.20)(vite@5.4.21(@types/node@24.13.3)(lightningcss@1.33.0))':
+  '@sveltejs/vite-plugin-svelte-inspector@2.1.0(@sveltejs/vite-plugin-svelte@3.1.2(svelte@4.2.20)(vite@5.4.21(@types/node@24.19.5)(lightningcss@1.33.0)))(svelte@4.2.20)(vite@5.4.21(@types/node@24.19.5)(lightningcss@1.33.0))':
     dependencies:
-      '@sveltejs/vite-plugin-svelte': 3.1.2(svelte@4.2.20)(vite@5.4.21(@types/node@24.13.3)(lightningcss@1.33.0))
+      '@sveltejs/vite-plugin-svelte': 3.1.2(svelte@4.2.20)(vite@5.4.21(@types/node@24.19.5)(lightningcss@1.33.0))
       debug: 4.4.3
       svelte: 4.2.20
-      vite: 5.4.21(@types/node@24.13.3)(lightningcss@1.33.0)
+      vite: 5.4.21(@types/node@24.19.5)(lightningcss@1.33.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@sveltejs/vite-plugin-svelte@3.1.2(svelte@4.2.20)(vite@5.4.21(@types/node@24.13.3)(lightningcss@1.33.0))':
+  '@sveltejs/vite-plugin-svelte@3.1.2(svelte@4.2.20)(vite@5.4.21(@types/node@24.19.5)(lightningcss@1.33.0))':
     dependencies:
-      '@sveltejs/vite-plugin-svelte-inspector': 2.1.0(@sveltejs/vite-plugin-svelte@3.1.2(svelte@4.2.20)(vite@5.4.21(@types/node@24.13.3)(lightningcss@1.33.0)))(svelte@4.2.20)(vite@5.4.21(@types/node@24.13.3)(lightningcss@1.33.0))
+      '@sveltejs/vite-plugin-svelte-inspector': 2.1.0(@sveltejs/vite-plugin-svelte@3.1.2(svelte@4.2.20)(vite@5.4.21(@types/node@24.19.5)(lightningcss@1.33.0)))(svelte@4.2.20)(vite@5.4.21(@types/node@24.19.5)(lightningcss@1.33.0))
       debug: 4.4.3
       deepmerge: 4.3.1
       kleur: 4.1.5
       magic-string: 0.30.21
       svelte: 4.2.20
       svelte-hmr: 0.16.0(svelte@4.2.20)
-      vite: 5.4.21(@types/node@24.13.3)(lightningcss@1.33.0)
-      vitefu: 0.2.5(vite@5.4.21(@types/node@24.13.3)(lightningcss@1.33.0))
+      vite: 5.4.21(@types/node@24.19.5)(lightningcss@1.33.0)
+      vitefu: 0.2.5(vite@5.4.21(@types/node@24.19.5)(lightningcss@1.33.0))
     transitivePeerDependencies:
       - supports-color
 
-  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.57.3)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
       obug: 3.0.0
       svelte: 5.57.3
-      vite: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
-      vitefu: 1.1.3(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))
+      vite: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
+      vitefu: 1.1.3(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))
 
   '@tsconfig/svelte@5.0.9': {}
 
   '@types/body-parser@1.19.6':
     dependencies:
       '@types/connect': 3.4.38
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
   '@types/chai@5.2.3':
     dependencies:
@@ -4180,7 +4174,7 @@ snapshots:
 
   '@types/connect@3.4.38':
     dependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
   '@types/cookie@0.6.0': {}
 
@@ -4192,14 +4186,14 @@ snapshots:
 
   '@types/express-serve-static-core@4.19.8':
     dependencies:
-      '@types/node': 24.12.2
+      '@types/node': 24.19.5
       '@types/qs': 6.15.0
       '@types/range-parser': 1.2.7
       '@types/send': 1.2.1
 
   '@types/express-serve-static-core@5.1.1':
     dependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
       '@types/qs': 6.15.0
       '@types/range-parser': 1.2.7
       '@types/send': 1.2.1
@@ -4220,25 +4214,21 @@ snapshots:
   '@types/fs-extra@11.0.4':
     dependencies:
       '@types/jsonfile': 6.1.4
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
   '@types/http-errors@2.0.5': {}
 
   '@types/jsonfile@6.1.4':
     dependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
   '@types/mime@1.3.5': {}
 
   '@types/node@12.20.55': {}
 
-  '@types/node@24.12.2':
+  '@types/node@24.19.5':
     dependencies:
-      undici-types: 7.16.0
-
-  '@types/node@24.13.3':
-    dependencies:
-      undici-types: 7.18.2
+      undici-types: 7.24.6
 
   '@types/picomatch@4.0.2': {}
 
@@ -4249,26 +4239,26 @@ snapshots:
   '@types/send@0.17.6':
     dependencies:
       '@types/mime': 1.3.5
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
   '@types/send@1.2.1':
     dependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
   '@types/serve-static@1.15.10':
     dependencies:
       '@types/http-errors': 2.0.5
-      '@types/node': 24.12.2
+      '@types/node': 24.19.5
       '@types/send': 0.17.6
 
   '@types/serve-static@2.2.0':
     dependencies:
       '@types/http-errors': 2.0.5
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
   '@types/set-cookie-parser@2.4.10':
     dependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
 
   '@types/yargs-parser@21.0.3': {}
 
@@ -4285,21 +4275,21 @@ snapshots:
       chai: 6.2.2
       tinyrainbow: 3.2.0
 
-  '@vitest/mocker@4.1.12(vite@7.3.7(@types/node@24.13.3)(lightningcss@1.33.0)(yaml@2.9.1))':
+  '@vitest/mocker@4.1.12(vite@7.3.7(@types/node@24.19.5)(lightningcss@1.33.0)(yaml@2.9.1))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.7(@types/node@24.13.3)(lightningcss@1.33.0)(yaml@2.9.1)
+      vite: 7.3.7(@types/node@24.19.5)(lightningcss@1.33.0)(yaml@2.9.1)
 
-  '@vitest/mocker@4.1.12(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@vitest/mocker@4.1.12(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+      vite: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
 
   '@vitest/pretty-format@4.1.12':
     dependencies:
@@ -5737,9 +5727,7 @@ snapshots:
 
   typescript@5.9.3: {}
 
-  undici-types@7.16.0: {}
-
-  undici-types@7.18.2: {}
+  undici-types@7.24.6: {}
 
   undici@6.27.0: {}
 
@@ -5763,17 +5751,17 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vite@5.4.21(@types/node@24.13.3)(lightningcss@1.33.0):
+  vite@5.4.21(@types/node@24.19.5)(lightningcss@1.33.0):
     dependencies:
       esbuild: 0.21.5
       postcss: 8.5.8
       rollup: 4.59.0
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
       fsevents: 2.3.3
       lightningcss: 1.33.0
 
-  vite@7.3.7(@types/node@24.13.3)(lightningcss@1.33.0)(yaml@2.9.1):
+  vite@7.3.7(@types/node@24.19.5)(lightningcss@1.33.0)(yaml@2.9.1):
     dependencies:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.5)
@@ -5782,12 +5770,12 @@ snapshots:
       rollup: 4.62.4
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
       fsevents: 2.3.3
       lightningcss: 1.33.0
       yaml: 2.9.1
 
-  vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1):
+  vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -5795,23 +5783,23 @@ snapshots:
       rolldown: 1.2.16
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
       esbuild: 0.28.2
       fsevents: 2.3.3
       yaml: 2.9.1
 
-  vitefu@0.2.5(vite@5.4.21(@types/node@24.13.3)(lightningcss@1.33.0)):
+  vitefu@0.2.5(vite@5.4.21(@types/node@24.19.5)(lightningcss@1.33.0)):
     optionalDependencies:
-      vite: 5.4.21(@types/node@24.13.3)(lightningcss@1.33.0)
+      vite: 5.4.21(@types/node@24.19.5)(lightningcss@1.33.0)
 
-  vitefu@1.1.3(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)):
+  vitefu@1.1.3(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)):
     optionalDependencies:
-      vite: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+      vite: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
 
-  vitest@4.1.12(@types/node@24.13.3)(vite@7.3.7(@types/node@24.13.3)(lightningcss@1.33.0)(yaml@2.9.1)):
+  vitest@4.1.12(@types/node@24.19.5)(vite@7.3.7(@types/node@24.19.5)(lightningcss@1.33.0)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@7.3.7(@types/node@24.13.3)(lightningcss@1.33.0)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(vite@7.3.7(@types/node@24.19.5)(lightningcss@1.33.0)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -5828,17 +5816,17 @@ snapshots:
       tinyexec: 1.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 7.3.7(@types/node@24.13.3)(lightningcss@1.33.0)(yaml@2.9.1)
+      vite: 7.3.7(@types/node@24.19.5)(lightningcss@1.33.0)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@types/node@24.13.3)(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)):
+  vitest@4.1.12(@types/node@24.19.5)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -5855,10 +5843,10 @@ snapshots:
       tinyexec: 1.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 8.3.5(@types/node@24.13.3)(esbuild@0.28.2)(yaml@2.9.1)
+      vite: 8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 24.19.5
     transitivePeerDependencies:
       - msw
 
