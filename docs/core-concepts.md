@@ -12,9 +12,20 @@ Svelte is Stack54's current templating language. Its component model lets templa
 
 Templates are rendered into HTML on the server. The application decides when and how to call a rendering helper and what response to send. See the [Express](../integrations/express/README.md) package guide for its view engine and middleware styles.
 
+Svelte components are server rendered by default. A component's `<script>` block supplies component logic and props during rendering; it does not become a browser script, and Stack54 does not hydrate the component. For browser interactivity, start with a browser script. Use the [island integration](integrations.md#islands) when an interaction is complex enough that managing reactive state in a Svelte component makes more sense.
+
 ## Browser assets are explicit
 
-Write the `<script>` and `<link>` tags that should appear in your HTML. Stack54 processes referenced assets and updates their output paths during the build; it does not invent client behavior, inject an application bundle, or choose a hydration strategy for you.
+Put page-level browser assets in HTML tags, rather than importing them from a Svelte component's `<script>` block. For example:
+
+```svelte
+<svelte:head>
+  <link rel="stylesheet" href="./page.css" />
+  <script src="./page.js"></script>
+</svelte:head>
+```
+
+Stack54 processes local assets referenced by `<link>` and `<script src>` and updates their output paths during the build. Files in the public `static/` directory can be referenced by their served URL, for example `<img src="/logo.svg" alt="" />`. Stack54 does not invent client behavior, inject an application bundle, or choose a hydration strategy for you.
 
 By default, Svelte component styles are included in the server render's `head`. Set `svelte.emitCss: true` to emit component styles as CSS assets, then set top-level `linkCss: true` to add build-time stylesheet links to rendered views. `linkCss` requires `svelte.emitCss`.
 
