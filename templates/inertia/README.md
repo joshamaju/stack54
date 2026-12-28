@@ -1,6 +1,6 @@
-# Hono example
+# Hono + Inertia example
 
-Demonstrates a Hono application using `@hono/vite-dev-server` during development and `@hono/node-server` in production.
+Demonstrates a Inertia in a Hono application using `@hono/inertia` & `@inertiajs/svelte`.
 
 ```sh
 npm install
