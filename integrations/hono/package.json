@@ -34,7 +34,7 @@
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
-    "@types/set-cookie-parser": "^2.4.7",
+    "@types/set-cookie-parser": "^3.0.0",
     "hono": "^4.6.10",
     "typescript": "^5.3.3",
     "vite": "^8.0.9"
