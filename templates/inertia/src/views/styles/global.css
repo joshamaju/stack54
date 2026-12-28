@@ -1,0 +1,42 @@
+:root {
+  --radius: 6px;
+  --bg: #fafafa;
+  --fg: #1a1a1a;
+  --muted: #666;
+  --error: #d32f2f;
+  --border: #e2e2e2;
+  --accent: #ff5b1f;
+  --accent-fg: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--fg);
+  background: var(--bg);
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  font-size: 28px;
+  margin: 0 0 16px;
+}

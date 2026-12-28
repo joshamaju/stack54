@@ -1,0 +1,5 @@
+features:
+  - Tailwindcss
+  - Hono
+  - Typescript
+  - Inertia
